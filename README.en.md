@@ -1,13 +1,50 @@
-[![NIVICT](images/nivict.png)](https://nivict.ru/en/)
-
 # Nikita Sheremetyev
 
 **Product Designer / UX/UI Designer** · [Русская версия](README.md)
 
-I design digital products and complex interfaces. In CyberShield, I connected a caller’s account of a suspected scam to a specific protective action. In RackTables, I designed the steps from selecting a server to checking a port and resolving a conflict.
+I design interfaces that help people make decisions. In CyberShield, that means choosing the first protective action after a suspicious call. In RackTables, it means resolving a server connection error. I select the work, direct the design and review each release of my own portfolio. I use AI assistants and automation during implementation and testing.
 
 **[Explore the interactive portfolio → nivict.ru](https://nivict.ru/en/)**  
-[View the portfolio · 26-page PDF](pdf/portfolio-en.pdf) · [Download PDF](https://github.com/failm3/nivict-portfolio/raw/refs/heads/main/pdf/portfolio-en.pdf) · [Résumé · PDF in Russian](pdf/resume-ru.pdf) · [Telegram](https://t.me/nivictru)
+[View the portfolio · 26-page PDF](pdf/portfolio-en.pdf) · [Download PDF](https://github.com/failm3/nivict-portfolio/raw/refs/heads/main/pdf/portfolio-en.pdf) · [Résumé · PDF in Russian](pdf/resume-ru.pdf) · [Telegram](https://t.me/nivictru)<br>
+[Figma · open the master](https://www.figma.com/design/bUW6tBzy0O6EtsI49Dreqb?node-id=590558575-400279) · [Explore in Figma Player](https://www.figma.com/proto/bUW6tBzy0O6EtsI49Dreqb/NIVICT?node-id=590558575-400279&page-id=590558575%3A2&scaling=scale-down&content-scaling=fixed) · [Print documents in Figma](https://www.figma.com/design/EoEXSAHKDp4nohS9ywHrek?node-id=1506668602-3)
+
+## Project index
+
+### Commercial work
+
+- **[CyberShield](https://nivict.ru/en/design/cyber-shield/)** · Scam-call assistant. Conversation design and action priority.<br>
+  [Figma](https://www.figma.com/design/bUW6tBzy0O6EtsI49Dreqb?node-id=590558575-68367) · [Player](https://www.figma.com/proto/bUW6tBzy0O6EtsI49Dreqb/NIVICT?node-id=590558575-68367&page-id=590558575%3A9&scaling=scale-down&content-scaling=fixed) · [Case notes](docs/projects.en.md#cybershield)
+- **[Money Flow](https://nivict.ru/en/design/money-flow/)** · Mobile platform for musicians. Mobile information architecture.<br>
+  [Figma](https://www.figma.com/design/bUW6tBzy0O6EtsI49Dreqb?node-id=590558575-70288) · [Player](https://www.figma.com/proto/bUW6tBzy0O6EtsI49Dreqb/NIVICT?node-id=590558575-70288&page-id=590558575%3A10&scaling=scale-down&content-scaling=fixed) · [Case notes](docs/projects.en.md#money-flow)
+- **[ATELIER 01 — Ambre Sec](https://nivict.ru/en/exhibition/sites/atelier/index.html)** · Fragrance landing page. Art direction and typography.<br>
+  [Figma](https://www.figma.com/design/bUW6tBzy0O6EtsI49Dreqb?node-id=590558575-78011) · [Player](https://www.figma.com/proto/bUW6tBzy0O6EtsI49Dreqb/NIVICT?node-id=590558575-78011&page-id=590558575%3A11&scaling=scale-down&content-scaling=fixed) · [Case notes](docs/projects.en.md#atelier-01)
+- **[STEREO](https://nivict.ru/en/exhibition/sites/stereo/index.html)** · Music festival programme. Interactive programme.<br>
+  [Figma](https://www.figma.com/design/bUW6tBzy0O6EtsI49Dreqb?node-id=590558575-87823) · [Player](https://www.figma.com/proto/bUW6tBzy0O6EtsI49Dreqb/NIVICT?node-id=590558575-87823&page-id=590558575%3A12&scaling=scale-down&content-scaling=fixed) · [Case notes](docs/projects.en.md#stereo)
+- **[RackTables](https://nivict.ru/en/design/racktables/)** · Server connection management. Operational UX and form errors.<br>
+  [Figma](https://www.figma.com/design/bUW6tBzy0O6EtsI49Dreqb?node-id=590558575-72725) · [Player](https://www.figma.com/proto/bUW6tBzy0O6EtsI49Dreqb/NIVICT?node-id=590558575-72725&page-id=590558575%3A13&scaling=scale-down&content-scaling=fixed) · [Case notes](docs/projects.en.md#racktables)
+- **[MONO](https://nivict.ru/en/exhibition/sites/mono/index.html)** · Architecture journal. Editorial layout and cropping.<br>
+  [Figma](https://www.figma.com/design/bUW6tBzy0O6EtsI49Dreqb?node-id=590558575-79184) · [Player](https://www.figma.com/proto/bUW6tBzy0O6EtsI49Dreqb/NIVICT?node-id=590558575-79184&page-id=590558575%3A14&scaling=scale-down&content-scaling=fixed) · [Case notes](docs/projects.en.md#mono)
+- **[Auras](https://nivict.ru/en/design/auras/)** · Web development studio site. Service architecture and shared components.<br>
+  [Figma](https://www.figma.com/design/bUW6tBzy0O6EtsI49Dreqb?node-id=590558575-66392) · [Player](https://www.figma.com/proto/bUW6tBzy0O6EtsI49Dreqb/NIVICT?node-id=590558575-66392&page-id=590558575%3A15&scaling=scale-down&content-scaling=fixed) · [Case notes](docs/projects.en.md#auras)
+- **[Sait Zhiv](https://nivict.ru/en/design/site-zhiv/)** · Website operations service. Visualising service state.<br>
+  [Figma](https://www.figma.com/design/bUW6tBzy0O6EtsI49Dreqb?node-id=590558575-74515) · [Player](https://www.figma.com/proto/bUW6tBzy0O6EtsI49Dreqb/NIVICT?node-id=590558575-74515&page-id=590558575%3A16&scaling=scale-down&content-scaling=fixed) · [Case notes](docs/projects.en.md#site-zhiv)
+
+### Selection assignment, personal identity and film
+
+- **[Yandex Search](https://nivict.ru/en/design/yandex/)** · Internship selection assignment. Tracing an answer to its source.<br>
+  [Figma](https://www.figma.com/design/bUW6tBzy0O6EtsI49Dreqb?node-id=590558575-76535) · [Player](https://www.figma.com/proto/bUW6tBzy0O6EtsI49Dreqb/NIVICT?node-id=590558575-76535&page-id=590558575%3A17&scaling=scale-down&content-scaling=fixed) · [Case notes](docs/projects.en.md#yandex)
+- **[NIVICT Identity](https://nivict.ru/en/exhibition/sites/nivict/index.html)** · Personal identity. Vector geometry and applications.<br>
+  [Figma](https://www.figma.com/design/bUW6tBzy0O6EtsI49Dreqb?node-id=590558575-82280) · [Player](https://www.figma.com/proto/bUW6tBzy0O6EtsI49Dreqb/NIVICT?node-id=590558575-82280&page-id=590558575%3A18&scaling=scale-down&content-scaling=fixed) · [Case notes](docs/projects.en.md#nivict)
+- **[PRECISION ASSEMBLY](https://nivict.ru/en/#portfolio-story)** · Independent portfolio film. Editing, sound and player integration.<br>
+  [Figma](https://www.figma.com/design/bUW6tBzy0O6EtsI49Dreqb?node-id=590558575-107925) · [Player](https://www.figma.com/proto/bUW6tBzy0O6EtsI49Dreqb/NIVICT?node-id=590558575-107925&page-id=590558575%3A19&scaling=scale-down&content-scaling=fixed) · [Case notes](docs/projects.en.md#film)
+
+## How I work
+
+For an engineering handoff, I pair the screen with a behaviour rule. In RackTables, a port conflict puts the message next to the field and keeps the chosen server. To discuss a visual decision, I show the MONO cover beside the next spread.
+
+[How NIVICT was built · ownership, tools and acceptance](docs/process.en.md) · [Competency map](docs/projects.en.md#evidence)
+
+[![NIVICT](images/nivict.png)](https://nivict.ru/en/)
 
 ## Commercial projects
 
@@ -62,14 +99,6 @@ A website for a web development studio. I designed the homepage, service pages a
 Hosting, backups and availability checks usually happen out of sight. I designed the service page and a series of interface states that show what happens to a website and where its backup appears.
 
 [![Sait Zhiv service page showing a website and its backup](images/site-zhiv.jpg)](https://nivict.ru/en/design/site-zhiv/)
-
-## Skills
-
-- **Product thinking and research.** Product hypotheses, business objectives, prioritisation, user interviews and journey mapping.
-- **UX and visual design.** User flows, information architecture, interface states, accessibility, typography and art direction.
-- **Design and technology.** Design systems, component design, interactive prototypes and front-end fundamentals.
-- **Applied AI and agentic workflows.** Research and analysis, AI-assisted prototyping, context engineering, agent orchestration, API and MCP integration, and quality assurance.
-- **Communication and management.** Explaining design decisions, writing briefs, managing teams and planning workflows.
 
 ## Other work
 
