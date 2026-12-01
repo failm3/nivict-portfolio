@@ -49,7 +49,9 @@
 
 Фото обложки — Travis Zhang, кадрирование. [Оригинал и лицензия CC BY-SA 4.0](https://nivict.ru/exhibition/sites/mono/media/credits.html)
 
-### [Auras (SBORKA)](https://nivict.ru/design/auras/)
+<a name="auras-sborka"></a>
+
+### [Auras](https://nivict.ru/design/auras/)
 
 Сайт студии веб-разработки. Я спроектировал главную, страницы услуг и объяснение процесса. У услуг разные первые экраны, а общая навигация и система компонентов связывают их в один сайт.
 

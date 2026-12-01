@@ -49,7 +49,9 @@ An architecture journal about space, light and materials. I composed the cover a
 
 Cover photograph by Travis Zhang, cropped. [Source and CC BY-SA 4.0 licence](https://nivict.ru/en/exhibition/sites/mono/media/credits.html)
 
-### [Auras (SBORKA)](https://nivict.ru/en/design/auras/)
+<a name="auras-sborka"></a>
+
+### [Auras](https://nivict.ru/en/design/auras/)
 
 A website for a web development studio. I designed the homepage, service pages and explanation of the development process. Each service has its own opening composition, while shared navigation and components tie the pages together.
 
