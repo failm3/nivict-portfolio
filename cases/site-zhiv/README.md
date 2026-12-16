@@ -1,4 +1,4 @@
-[← Все проекты](../../) · [Текст кейса](#текст-кейса) · [Интерактивная версия](https://nivict.ru/design/site-zhiv/)
+[← Все проекты](../../README.md) · [Текст кейса](#текст-кейса) · [Интерактивная версия](https://nivict.ru/design/site-zhiv/)
 
 # Сайт Жив
 
@@ -38,4 +38,4 @@
 
 </details>
 
-[← Яндекс Поиск](../yandex-search/) · [Все проекты](../../) · [Auras →](../auras/)
+[← Яндекс Поиск](../yandex-search/README.md) · [Все проекты](../../README.md) · [Auras →](../auras/README.md)

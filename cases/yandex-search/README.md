@@ -1,4 +1,4 @@
-[← Все проекты](../../) · [Текст кейса](#текст-кейса) · [Интерактивная версия](https://nivict.ru/design/yandex-search/)
+[← Все проекты](../../README.md) · [Текст кейса](#текст-кейса) · [Интерактивная версия](https://nivict.ru/design/yandex-search/)
 
 # Яндекс Поиск
 
@@ -70,4 +70,4 @@
 
 </details>
 
-[← КиберЩит](../cybershield/) · [Все проекты](../../) · [Сайт Жив →](../site-zhiv/)
+[← КиберЩит](../cybershield/README.md) · [Все проекты](../../README.md) · [Сайт Жив →](../site-zhiv/README.md)

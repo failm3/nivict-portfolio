@@ -1,4 +1,4 @@
-[← Все проекты](../../) · [Текст кейса](#текст-кейса) · [Интерактивная версия](https://nivict.ru/design/racktables/)
+[← Все проекты](../../README.md) · [Текст кейса](#текст-кейса) · [Интерактивная версия](https://nivict.ru/design/racktables/)
 
 # RackTables
 
@@ -96,4 +96,4 @@
 
 </details>
 
-[← ATELIER 01 — Ambre Sec](../atelier-01/) · [Все проекты](../../) · [Money Flow →](../money-flow/)
+[← ATELIER 01 — Ambre Sec](../atelier-01/README.md) · [Все проекты](../../README.md) · [Money Flow →](../money-flow/README.md)

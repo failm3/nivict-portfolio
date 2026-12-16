@@ -1,4 +1,4 @@
-[← Все проекты](../../) · [Текст кейса](#текст-кейса) · [Интерактивная версия](https://nivict.ru/design/cybershield/)
+[← Все проекты](../../README.md) · [Текст кейса](#текст-кейса) · [Интерактивная версия](https://nivict.ru/design/cybershield/)
 
 # КиберЩит
 
@@ -105,4 +105,4 @@
 
 </details>
 
-[← Money Flow](../money-flow/) · [Все проекты](../../) · [Яндекс Поиск →](../yandex-search/)
+[← Money Flow](../money-flow/README.md) · [Все проекты](../../README.md) · [Яндекс Поиск →](../yandex-search/README.md)

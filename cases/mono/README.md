@@ -1,4 +1,4 @@
-[← Все проекты](../../) · [Текст кейса](#текст-кейса) · [Интерактивная версия](https://nivict.ru/design/mono/)
+[← Все проекты](../../README.md) · [Текст кейса](#текст-кейса) · [Интерактивная версия](https://nivict.ru/design/mono/)
 
 # MONO
 
@@ -62,4 +62,4 @@
 
 </details>
 
-[← Auras](../auras/) · [Все проекты](../../) · [STEREO →](../stereo/)
+[← Auras](../auras/README.md) · [Все проекты](../../README.md) · [STEREO →](../stereo/README.md)

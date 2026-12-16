@@ -1,4 +1,4 @@
-[← Все проекты](../../) · [Текст кейса](#текст-кейса) · [Интерактивная версия](https://nivict.ru/design/money-flow/)
+[← Все проекты](../../README.md) · [Текст кейса](#текст-кейса) · [Интерактивная версия](https://nivict.ru/design/money-flow/)
 
 # Money Flow
 
@@ -107,4 +107,4 @@
 
 </details>
 
-[← RackTables](../racktables/) · [Все проекты](../../) · [КиберЩит →](../cybershield/)
+[← RackTables](../racktables/README.md) · [Все проекты](../../README.md) · [КиберЩит →](../cybershield/README.md)

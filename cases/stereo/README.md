@@ -1,4 +1,4 @@
-[← Все проекты](../../) · [Текст кейса](#текст-кейса) · [Интерактивная версия](https://nivict.ru/design/stereo/)
+[← Все проекты](../../README.md) · [Текст кейса](#текст-кейса) · [Интерактивная версия](https://nivict.ru/design/stereo/)
 
 # STEREO
 
@@ -31,4 +31,4 @@
 
 </details>
 
-[← MONO](../mono/) · [Все проекты](../../) · [ATELIER 01 — Ambre Sec →](../atelier-01/)
+[← MONO](../mono/README.md) · [Все проекты](../../README.md) · [ATELIER 01 — Ambre Sec →](../atelier-01/README.md)

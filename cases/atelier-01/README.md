@@ -1,4 +1,4 @@
-[← Все проекты](../../) · [Текст кейса](#текст-кейса) · [Интерактивная версия](https://nivict.ru/design/atelier-01/)
+[← Все проекты](../../README.md) · [Текст кейса](#текст-кейса) · [Интерактивная версия](https://nivict.ru/design/atelier-01/)
 
 # ATELIER 01 — Ambre Sec
 
@@ -45,4 +45,4 @@
 
 </details>
 
-[← STEREO](../stereo/) · [Все проекты](../../) · [RackTables →](../racktables/)
+[← STEREO](../stereo/README.md) · [Все проекты](../../README.md) · [RackTables →](../racktables/README.md)
